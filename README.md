@@ -66,3 +66,7 @@ the clients' metrics endpoints.
   The Host dashboard's temperature panels come from node-exporter's `hwmon` collector, so
   they show whatever sensors the mainboard exposes; a box with no readable sensor shows N/A.
 - Other Grafana settings can be changed with `GF_<SECTION>_<KEY>` environment variables.
+
+## Licence
+
+AVADO's own code in this repository is licensed under the [GNU General Public License v3.0](LICENSE). Programs and files from other projects that are used or packaged here keep their own licences.
